@@ -1,4 +1,4 @@
-# MPU-401 resarch
+# MPU-401 research
 
 MPU-401 gate array verilog based on InfoSecDJ's and AppleSauce's decap. Completely untested.
 
